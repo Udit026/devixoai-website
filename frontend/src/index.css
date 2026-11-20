@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Page accent colours (har page / product apne hisaab se override karta hai —
+   dekho src/data/themes.js). Default = Devixo blue. */
+:root {
+  --accent: #344cd4;
+  --accent-tint: #eaebfc; /* hero illustration + CTA band ka background */
+  --accent-soft: #dfe2fb; /* chhote chips / illustration tiles */
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-body antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply text-navy;
+  }
+  /* Keyboard users ke liye clear focus ring */
+  :focus-visible {
+    outline: 3px solid #344cd4;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  /* ---------- Layout ---------- */
+  .container-x {
+    @apply mx-auto w-full max-w-[1280px] px-[22px] md:px-8;
+  }
+  /* Har content section: upar divider line + spacing */
+  .section {
+    @apply container-x border-t border-line py-12 md:py-14;
+  }
+  .section-first {
+    @apply container-x py-10 md:py-14;
+  }
+
+  /* ---------- Text ---------- */
+  .eyebrow {
+    @apply text-xs font-bold uppercase tracking-wide text-accent;
+  }
+  .h2 {
+    @apply text-h2 font-bold;
+  }
+  .prose-lead {
+    @apply max-w-[46rem] text-lead text-body;
+  }
+
+  /* ---------- Buttons ---------- */
+  .btn {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold transition-colors duration-150 md:text-[15px];
+  }
+  .btn-primary {
+    @apply btn bg-brand text-white hover:bg-brand-dark;
+  }
+  .btn-outline {
+    @apply btn border border-line bg-white text-navy hover:border-brand hover:text-brand;
+  }
+
+  /* ---------- Cards ---------- */
+  .card {
+    @apply flex h-full flex-col rounded-2xl border border-line bg-card p-6;
+  }
+  .chip {
+    @apply mb-3 inline-flex self-start h-6 min-w-[26px] items-center justify-center rounded-md bg-accent-soft px-1.5 text-[11px] font-bold text-accent;
+  }
+
+  /* ---------- CTA band ---------- */
+  .cta-band {
+    @apply rounded-3xl bg-accent-tint px-6 py-9 md:px-11 md:py-11;
+  }
+
+  /* ---------- Forms (Contact) ---------- */
+  .field-label {
+    @apply mb-2 block text-lg font-semibold text-navy;
+  }
+  .input-field {
+    @apply w-full rounded-xl border border-line bg-surface px-4 py-3 text-base text-navy outline-none transition-colors placeholder:text-body/70 focus:border-brand;
+  }
+  .input-error {
+    @apply border-red-600;
+  }
+  .field-error {
+    @apply mt-1.5 text-sm font-medium text-red-700;
+  }
+
+  /* ---------- Hero illustration dotted background ---------- */
+  .dots-bg {
+    background-image: radial-gradient(rgba(104, 68, 197, 0.28) 1.1px, transparent 1.2px);
+    background-size: 22px 22px;
+  }
+}
