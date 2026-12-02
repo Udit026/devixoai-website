@@ -7,8 +7,8 @@ import { Link } from "react-router-dom";
 export function LogoMark({ className = "h-8 w-8" }) {
   return (
     <svg className={className} viewBox="0 0 32 32" aria-hidden="true">
-      <rect width="32" height="32" rx="8" fill="#344CD4" />
-      <path d="M8.5 10.5 16 22.5l7.5-12" fill="none" stroke="#fff" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
+      <rect width="32" height="32" rx="8" fill="#F5A524" />
+      <path d="M8.5 10.5 16 22.5l7.5-12" fill="none" stroke="#050506" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }

@@ -29,22 +29,22 @@ function Rings() {
 
 function Stack() {
   // 5 slabs, neeche se upar. Rang aur size yahan badal sakte ho.
-  const tops = ["#B3AFEF", "#C3BFF3", "#D8D5F8", "#EDEBFC", "#FBFAFF"];
+  const tops = ["#6B4207", "#8C5709", "#B8730C", "#E39A1B", "#FFC25A"];
   const slabs = tops.map((top, i) => ({ top, cx: 278 + i * 12.5, cy: 240 - i * 30 }));
   const w = 105, h = 48, t = 18;
   return (
     <g>
       {slabs.map(({ top, cx, cy }, i) => (
         <g key={i}>
-          <polygon points={`${cx - w},${cy} ${cx},${cy + h} ${cx},${cy + h + t} ${cx - w},${cy + t}`} fill="#3C50D2" />
-          <polygon points={`${cx},${cy + h} ${cx + w},${cy} ${cx + w},${cy + t} ${cx},${cy + h + t}`} fill="#8A6FE5" />
+          <polygon points={`${cx - w},${cy} ${cx},${cy + h} ${cx},${cy + h + t} ${cx - w},${cy + t}`} fill="#5A3606" />
+          <polygon points={`${cx},${cy + h} ${cx + w},${cy} ${cx + w},${cy + t} ${cx},${cy + h + t}`} fill="#9A5F0A" />
           <polygon points={`${cx},${cy - h} ${cx + w},${cy} ${cx},${cy + h} ${cx - w},${cy}`} fill={top} />
         </g>
       ))}
       {/* top par check-mark */}
       <polyline
         points={`${328 - 32},${120 - 6} ${328 - 6},${120 + 9} ${328 + 36},${120 - 20}`}
-        fill="none" stroke="#344CD4" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"
+        fill="none" stroke="#1A1306" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"
       />
     </g>
   );
@@ -86,13 +86,13 @@ function Panels({ tiles, labels }) {
   const xs = [75, 217, 359];
   return (
     <g>
-      <rect x="66" y="74" width="446" height="245" rx="14" fill="#D5DCF3" />
-      <rect x="62" y="68" width="446" height="245" rx="14" fill="#fff" />
+      <rect x="66" y="74" width="446" height="245" rx="14" fill="#000" opacity=".5" />
+      <rect x="62" y="68" width="446" height="245" rx="14" fill="#0C0C0F" stroke="rgba(255,255,255,.12)" />
       <rect x="62" y="68" width="446" height="30" rx="14" className="fill-surface" />
       <rect x="62" y="84" width="446" height="14" className="fill-surface" />
       <circle cx="74" cy="83" r="2.6" className="fill-accent" />
-      <circle cx="84" cy="83" r="2.6" fill="#D5DCF3" />
-      <circle cx="94" cy="83" r="2.6" fill="#D5DCF3" />
+      <circle cx="84" cy="83" r="2.6" fill="#3a3a44" />
+      <circle cx="94" cy="83" r="2.6" fill="#3a3a44" />
       {xs.map((x, i) => (
         <g key={i} transform={`translate(${x} 109)`}>
           <rect width="136" height="192" rx="8" className="fill-accent-tint" />
@@ -106,7 +106,7 @@ function Panels({ tiles, labels }) {
 
 export default function HeroArt({ variant = "panels", tiles = "bars", labels = [], caption }) {
   return (
-    <div className="dots-bg relative aspect-[572/402] w-full overflow-hidden rounded-[28px] bg-accent-tint" role="img" aria-label={caption || "Illustration"}>
+    <div className="dots-bg relative aspect-[572/402] w-full animate-float overflow-hidden rounded-[28px] border border-line bg-accent-tint shadow-window" role="img" aria-label={caption || "Illustration"}>
       <svg viewBox="0 0 572 402" className="absolute inset-0 h-full w-full" aria-hidden="true">
         <Rings />
         {variant === "stack" ? (
@@ -119,7 +119,7 @@ export default function HeroArt({ variant = "panels", tiles = "bars", labels = [
         )}
       </svg>
       {caption && (
-        <span className="absolute bottom-3 left-3 rounded-md bg-white px-2.5 py-1 text-[11px] font-semibold text-accent md:text-xs">
+        <span className="absolute bottom-3 left-3 rounded-full border border-line bg-black/70 px-3 py-1 backdrop-blur text-[11px] font-semibold text-accent md:text-xs">
           {caption}
         </span>
       )}

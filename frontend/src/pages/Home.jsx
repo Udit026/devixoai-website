@@ -1,5 +1,9 @@
 import Page from "../components/Page";
-import PageHero from "../components/PageHero";
+import AnimatedHero from "../components/AnimatedHero";
+import Marquee from "../components/Marquee";
+import ScrollText from "../components/ScrollText";
+import RocketLaunch from "../components/RocketLaunch";
+import Accordion from "../components/Accordion";
 import Section from "../components/Section";
 import CardGrid from "../components/CardGrid";
 import Card from "../components/Card";
@@ -10,7 +14,7 @@ import { HiArrowUpRight, HiOutlineSparkles, HiOutlineCodeBracket, HiOutlineLight
 import { products } from "../data/products";
 
 // ============ HOME PAGE ============
-// Text badalna ho to neeche ke arrays / JSX mein badlo.
+// Content wahi hai jo pehle tha. Text badalna ho to neeche ke arrays / JSX mein badlo.
 
 const capabilities = [
   { title: "AI & automation", text: "Explore agents, document processing and workflow integrations for repetitive work.", icon: HiOutlineSparkles, to: "/ai-automation" },
@@ -25,13 +29,22 @@ const process = [
   { title: "Improve", text: "Use feedback and operating data to prioritise changes." },
 ];
 
+// Accordion (pehle ye 4 alag text sections the)
+const more = [
+  { title: "Where these products fit", text: "Schools and education teams can explore administration and event media. Families can explore tools for talking about pocket money and saving. Businesses with a different need can bring a custom software or automation brief." },
+  { title: "Choose technology around the work", text: "Explore the roles of application architecture, data, cloud delivery and integrations. We select the stack around the systems the software needs to work with and the team that will support it." },
+  { title: "Why work with Devixo India", text: "Building products informs how we approach custom work. We think about the entire lifecycle, from the first user action to the operating decisions that come after launch." },
+  { title: "Our vision and mission", text: "Our vision is for business software to make everyday work easier to understand and manage. Our mission is to build products and custom systems around the people who use them." },
+];
+
 export default function Home() {
+  const marqueeItems = ["AI & automation", "Software development", "Technology consulting", ...products.map((p) => p.name)];
   return (
     <Page
       title="AI Automation & Software Development — Devixo India"
       description="Explore Devixo India’s software products, AI automation and custom development services for organisations building better digital operations."
     >
-      <PageHero
+      <AnimatedHero
         eyebrow="Software products & engineering"
         title="Build better software. Make work flow."
         text="Devixo India builds software products and develops AI automation and custom applications for businesses that want simpler, more connected operations."
@@ -39,10 +52,11 @@ export default function Home() {
           { label: "Explore our solutions", to: "/ai-automation" },
           { label: "Discuss your project", to: "/contact", variant: "outline" },
         ]}
-        art={{ variant: "stack", caption: "AI & software" }}
       />
 
-      <Section
+      <Marquee items={marqueeItems} />
+
+      <ScrollText
         title="Together, products and engineering"
         text="Devixo India develops its own software products and works with businesses on custom technology. Explore a product for a specific need, or bring us a process or application you need to build around your team."
       />
@@ -67,33 +81,11 @@ export default function Home() {
         </CardGrid>
       </Section>
 
-      <Section
-        title="Where these products fit"
-        text="Schools and education teams can explore administration and event media. Families can explore tools for talking about pocket money and saving. Businesses with a different need can bring a custom software or automation brief."
-      />
+      <RocketLaunch eyebrow="How we work" title="A delivery process you can follow" steps={process} />
 
-      <Section title="A delivery process you can follow">
-        <CardGrid cols={2}>
-          {process.map((s, i) => (
-            <Card key={s.title} num={`0${i + 1}`} title={s.title} text={s.text} />
-          ))}
-        </CardGrid>
+      <Section title="More about Devixo India">
+        <Accordion items={more} />
       </Section>
-
-      <Section
-        title="Choose technology around the work"
-        text="Explore the roles of application architecture, data, cloud delivery and integrations. We select the stack around the systems the software needs to work with and the team that will support it."
-      />
-
-      <Section
-        title="Why work with Devixo India"
-        text="Building products informs how we approach custom work. We think about the entire lifecycle, from the first user action to the operating decisions that come after launch."
-      />
-
-      <Section
-        title="Our vision and mission"
-        text="Our vision is for business software to make everyday work easier to understand and manage. Our mission is to build products and custom systems around the people who use them."
-      />
 
       <CTAStrip
         title="Tell us what you want to build"

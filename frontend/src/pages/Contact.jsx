@@ -190,7 +190,7 @@ export default function Contact() {
               <button type="submit" disabled={status === "sending"} className="btn-primary disabled:opacity-60">
                 Send inquiry
               </button>
-              <p role="status" className={`text-sm font-medium ${status === "error" ? "text-red-700" : "text-body"}`}>
+              <p role="status" className={`text-sm font-medium ${status === "error" ? "text-red-400" : "text-body"}`}>
                 {status === "sending" && msg.sending}
                 {status === "error" && msg.error}
               </p>
