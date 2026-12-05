@@ -12,18 +12,18 @@ import { products } from "../data/products";
 export default function Products() {
   return (
     <Page
-      title="Software Products for Schools & Families — Devixo India"
-      description="Explore ClicknShare for school event photos, Net2school for school operations and Kiddy Wallet for pocket-money learning."
+      title="Software Products for Schools, Events & Families — Devixo India"
+      description="Explore ClicknShare for AI face search on event photos, Net2School for school event streaming and photo search and Kiddy Wallet for school student payments."
     >
       <PageHero
         eyebrow="Devixo India products"
         title="Three products for everyday needs."
-        text="Explore software for school event photos, school operations and pocket-money learning."
+        text="Explore software for event photo search, school event streaming and school student payments."
         actions={[
           { label: "Explore the products", to: "#products" },
           { label: "Ask about a product", to: "/contact?interest=demo", variant: "outline" },
         ]}
-        art={{ variant: "panels", tiles: "bars", labels: ["ClicknShare", "Net2school", "Kiddy Wallet"], caption: "Products · Illustrative" }}
+        art={{ variant: "panels", tiles: "bars", labels: ["ClicknShare", "Net2School", "Kiddy Wallet"], caption: "Products · Illustrative" }}
       />
 
       <Section id="products" title="Find the product that fits">

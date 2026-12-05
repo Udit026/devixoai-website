@@ -7,9 +7,9 @@ import CTAStrip from "../components/CTAStrip";
 // Teen audience sections + "different problem" section. Sab text-only sections hain.
 
 const blocks = [
-  { title: "Education and school operations", text: "For schools coordinating administration, attendance, academic tracking and communications, Net2school brings these parts of the school day into one platform." },
-  { title: "Education events and school media", text: "ClicknShare is designed for schools and families sharing event photos. Explore how AI-assisted photo matching fits into a school event workflow." },
-  { title: "Family financial learning", text: "Kiddy Wallet focuses on introducing children and families to digital money management, pocket money and saving habits." },
+  { title: "School events", text: "For school events, Net2School combines live streaming, a video archive and AI photo search." },
+  { title: "Wedding and corporate event photography", text: "ClicknShare is AI face search for event photography. Upload once, and guests find their own photos in seconds." },
+  { title: "School payments for students and parents", text: "Kiddy Wallet is a digital wallet for school students. Parents add money and set limits, and students pay by QR code at the canteen or vendor counter." },
   { title: "Working on a different business problem?", text: "Tell us about the users, workflow and existing systems. A discovery conversation can establish whether custom software or automation fits the work." },
 ];
 
@@ -18,17 +18,17 @@ export default function Industries() {
     <Page
       theme="violet"
       title="Software for Schools & Families — Devixo India"
-      description="Explore Devixo India’s products for school administration, education event media and family financial learning, plus custom software discovery."
+      description="Explore Devixo India’s products for school events, event photography and a school student wallet, plus custom software discovery."
     >
       <PageHero
         eyebrow="Industries & audiences"
-        title="Software for schools and families."
-        text="Explore the needs behind our products, from running a school day to sharing event photos and introducing children to pocket money."
+        title="Software for schools, events and families."
+        text="Explore the needs behind our products, from streaming a school event to finding event photos with AI face search and letting students pay at school with a parent-funded wallet."
         actions={[
           { label: "Explore our products", to: "/products" },
           { label: "Discuss a different use case", to: "/contact", variant: "outline" },
         ]}
-        art={{ variant: "stack", caption: "Schools & families" }}
+        art={{ variant: "stack", caption: "Schools, events & families" }}
       />
 
       {blocks.map((b) => (

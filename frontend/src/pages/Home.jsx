@@ -31,7 +31,7 @@ const process = [
 
 // Accordion (pehle ye 4 alag text sections the)
 const more = [
-  { title: "Where these products fit", text: "Schools and education teams can explore administration and event media. Families can explore tools for talking about pocket money and saving. Businesses with a different need can bring a custom software or automation brief." },
+  { title: "Where these products fit", text: "Schools can explore live streaming, a video archive and AI photo search for school events. Photographers and event organisers can explore AI face search for weddings and corporate events. Parents and students can explore a school wallet for canteen and vendor payments. Businesses with a different need can bring a custom software or automation brief." },
   { title: "Choose technology around the work", text: "Explore the roles of application architecture, data, cloud delivery and integrations. We select the stack around the systems the software needs to work with and the team that will support it." },
   { title: "Why work with Devixo India", text: "Building products informs how we approach custom work. We think about the entire lifecycle, from the first user action to the operating decisions that come after launch." },
   { title: "Our vision and mission", text: "Our vision is for business software to make everyday work easier to understand and manage. Our mission is to build products and custom systems around the people who use them." },

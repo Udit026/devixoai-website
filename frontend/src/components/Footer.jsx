@@ -11,7 +11,7 @@ export default function Footer() {
       <div className="container-x relative z-10 py-12">
         <div className="grid gap-10 md:grid-cols-[1.3fr_1fr]">
           <div>
-            <Logo />
+            <Logo variant="full" />
             <p className="mt-4 max-w-sm text-sm text-body">{site.tagline}</p>
           </div>
           <nav aria-label="Footer" className="grid grid-cols-2 gap-6">
