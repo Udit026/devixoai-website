@@ -1,5 +1,7 @@
 import { Link } from "react-router-dom";
 import Logo from "./Logo";
+import { FaFacebookF, FaInstagram } from "react-icons/fa";
+import { HiOutlineMapPin } from "react-icons/hi2";
 import { site, footerLinks } from "../data/site";
 
 // Footer ke links aur tagline: src/data/site.js se badlo.
@@ -13,6 +15,26 @@ export default function Footer() {
           <div>
             <Logo variant="full" />
             <p className="mt-4 max-w-sm text-sm text-body">{site.tagline}</p>
+            {/* Address — src/data/site.js se badlo */}
+            <address className="mt-4 flex max-w-sm items-start gap-2 text-sm not-italic text-body">
+              <HiOutlineMapPin aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-brand" />
+              <span>{site.address}</span>
+            </address>
+            {/* Social icons — links src/data/site.js se badlo */}
+            <div className="mt-5 flex items-center gap-3">
+              {site.social.facebook && (
+                <a href={site.social.facebook} target="_blank" rel="noopener noreferrer" aria-label="Devixo India on Facebook (opens in a new tab)"
+                  className="flex h-10 w-10 items-center justify-center rounded-full border border-line text-navy/80 transition-colors hover:border-brand hover:text-brand">
+                  <FaFacebookF aria-hidden="true" />
+                </a>
+              )}
+              {site.social.instagram && (
+                <a href={site.social.instagram} target="_blank" rel="noopener noreferrer" aria-label="Devixo India on Instagram (opens in a new tab)"
+                  className="flex h-10 w-10 items-center justify-center rounded-full border border-line text-navy/80 transition-colors hover:border-brand hover:text-brand">
+                  <FaInstagram aria-hidden="true" />
+                </a>
+              )}
+            </div>
           </div>
           <nav aria-label="Footer" className="grid grid-cols-2 gap-6">
             {cols.map((col, i) => (

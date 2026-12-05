@@ -8,6 +8,13 @@ export const site = {
   // TODO: apna asli scheduling link (Calendly / Google Calendar etc.) yahan daalo.
   // Khaali chhodoge to "Schedule a consultation" button contact form par le jayega.
   schedulingUrl: "",
+  // Footer mein dikhne wala address
+  address: "185 Raja Garden, New Delhi, Delhi 110015, India",
+  // Footer ke social links (khaali "" chhodoge to icon nahi dikhega)
+  social: {
+    facebook: "https://www.facebook.com/Devixoindia/",
+    instagram: "https://www.instagram.com/devixoindia/",
+  },
 };
 
 // Header ke links (order mockup ke hisaab se)

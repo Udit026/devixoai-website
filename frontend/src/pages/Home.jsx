@@ -30,8 +30,10 @@ const process = [
 ];
 
 // Accordion (pehle ye 4 alag text sections the)
+// NOTE: "Where these products fit" se Kiddy Wallet wali line hata di gayi hai
+// (purani line: "Parents and students can explore a school wallet for canteen and vendor payments.")
 const more = [
-  { title: "Where these products fit", text: "Schools can explore live streaming, a video archive and AI photo search for school events. Photographers and event organisers can explore AI face search for weddings and corporate events. Parents and students can explore a school wallet for canteen and vendor payments. Businesses with a different need can bring a custom software or automation brief." },
+  { title: "Where these products fit", text: "Schools can explore live streaming, a video archive and AI photo search for school events. Photographers and event organisers can explore AI face search for weddings and corporate events. Businesses with a different need can bring a custom software or automation brief." },
   { title: "Choose technology around the work", text: "Explore the roles of application architecture, data, cloud delivery and integrations. We select the stack around the systems the software needs to work with and the team that will support it." },
   { title: "Why work with Devixo India", text: "Building products informs how we approach custom work. We think about the entire lifecycle, from the first user action to the operating decisions that come after launch." },
   { title: "Our vision and mission", text: "Our vision is for business software to make everyday work easier to understand and manage. Our mission is to build products and custom systems around the people who use them." },
@@ -62,7 +64,7 @@ export default function Home() {
       />
 
       <Section title="Explore our products">
-        <CardGrid cols={3}>
+        <CardGrid cols={products.length === 2 ? 2 : 3}> {/* 2 products -> 2 barabar columns (poori width), 3 ya zyada -> 3 columns */}
           {products.map((p) => (
             <ProductCard key={p.slug} product={p} desc="short" />
           ))}
