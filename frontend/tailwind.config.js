@@ -26,7 +26,7 @@ export default {
         band: "#1A1308",
         clicknshare: "#A78BFA",
         net2school: "#60A5FA",
-        kiddywallet: "#34D399",
+        // kiddywallet: "#34D399", // Kiddy Wallet commented out
         accent: "var(--accent)",
         "accent-tint": "var(--accent-tint)",
         "accent-soft": "var(--accent-soft)",

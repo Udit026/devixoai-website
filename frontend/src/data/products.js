@@ -1,6 +1,6 @@
 // ============ PRODUCTS DATA ============
-// Teeno products ka poora content yahin hai. Home, Products, Industries aur
-// teeno product pages (pages/products/*.jsx) yahin se data lete hain.
+// Dono products (ClicknShare, Net2School) ka poora content yahin hai. Home, Products, Industries aur
+// dono product pages (pages/products/*.jsx) yahin se data lete hain.
 // Text badalna ho to sirf yahan badlo — har jagah automatically update ho jayega.
 //
 // Note: sab capability descriptions screenshot-based hain. Publish karne se pehle
@@ -132,66 +132,67 @@ export const products = [
     },
   },
 
-  {
-    slug: "kiddy-wallet",
-    name: "Kiddy Wallet",
-    letter: "K",
-    theme: "kiddywallet",
-    path: "/products/kiddy-wallet",
-    // Kiddy Wallet ka abhi koi public link nahi hai. App publish hone par yahan Play Store / App Store ka link daalo:
-    //   externalUrl: "https://play.google.com/store/apps/details?id=...",
-    //   externalLabel: "Get the app",   (optional — button ka text; na do to "Visit Kiddy Wallet" dikhega)
-    shortDesc: "A digital school wallet. Parents add money, students pay by QR code.",
-    listDesc:
-      "For parents and school students. Parents add money and set spending limits, and students scan a QR code at the school canteen or vendor counter to pay.",
-    seoTitle: "Kiddy Wallet — Digital Wallet for School Students",
-    metaDescription:
-      "Kiddy Wallet is a digital wallet app for school students. Parents add money and set limits, and students pay by QR code at the canteen or vendor counter.",
-    eyebrow: "Digital school wallet",
-    title: "A school wallet parents control and students can use.",
-    text: "Kiddy Wallet is a digital wallet app for school students. Parents add money and set spending limits, and students scan a QR code to pay at the school canteen or vendor counter.",
-    art: { tiles: "circles", labels: ["Parent top-up", "QR payment", "School essentials"], caption: "School wallet concept · Illustrative" },
-    intro: {
-      title: "School spending, planned by parents and simple for students",
-      text: "Students often need to pay for food, stationery and uniforms during the school day. Kiddy Wallet lets parents add money to their child’s wallet and decide how much can be spent, while students pay with a quick QR code scan.",
-    },
-    features: {
-      title: "What Kiddy Wallet offers",
-      cols: 2,
-      items: [
-        { title: "Parent-funded wallet", text: "Parents add money to their child’s wallet whenever it is needed." },
-        { title: "Spending limits and allocation", text: "Parents set spending limits or allocate funds, so students spend within the amount provided." },
-        { title: "QR code payments", text: "Students scan a QR code at the school canteen or vendor counter to pay from their wallet balance." },
-        { title: "Everyday school essentials", text: "Use the wallet for food, stationery, school uniforms and other school essentials." },
-      ],
-    },
-    workflow: {
-      title: "How a purchase works",
-      cols: 3,
-      items: [
-        { title: "Parent adds money", text: "A parent adds money to the wallet and sets a spending limit or allocates funds." },
-        { title: "Student scans the QR code", text: "At the canteen or vendor counter, the student scans the QR code to pay." },
-        { title: "Paid from the balance", text: "The purchase is made from the wallet balance, within the amount allocated by the parent." },
-      ],
-    },
-    who: {
-      title: "Who it’s for",
-      text: "Parents who want to fund and guide their child’s school spending, and students who want a simple, cash-free way to pay for food, stationery, uniforms and other school essentials.",
-    },
-    questions: {
-      title: demoQuestionsTitle,
-      items: [
-        { title: "How do parents manage the wallet?", text: "Ask to see how a parent adds money, sets spending limits and allocates funds." },
-        { title: "How do payments work at the counter?", text: "Ask to see a student scanning a QR code at a canteen or vendor counter." },
-        { title: "What can students buy?", text: "Ask which items and vendors can be supported at your school, such as food, stationery and uniforms." },
-      ],
-    },
-    cta: {
-      title: "See Kiddy Wallet in a school day",
-      text: "Ask for a walkthrough from a parent adding money to a student paying at the canteen.",
-      label: "Request a demo",
-    },
-  },
+  // ===== KIDDY WALLET (COMMENTED OUT) — wapas dikhana ho to neeche ki saari "//" lines se // hata do =====
+  // {
+  //   slug: "kiddy-wallet",
+  //   name: "Kiddy Wallet",
+  //   letter: "K",
+  //   theme: "kiddywallet",
+  //   path: "/products/kiddy-wallet",
+  //   // Kiddy Wallet ka abhi koi public link nahi hai. App publish hone par yahan Play Store / App Store ka link daalo:
+  //   //   externalUrl: "https://play.google.com/store/apps/details?id=...",
+  //   //   externalLabel: "Get the app",   (optional — button ka text; na do to "Visit Kiddy Wallet" dikhega)
+  //   shortDesc: "A digital school wallet. Parents add money, students pay by QR code.",
+  //   listDesc:
+  //     "For parents and school students. Parents add money and set spending limits, and students scan a QR code at the school canteen or vendor counter to pay.",
+  //   seoTitle: "Kiddy Wallet — Digital Wallet for School Students",
+  //   metaDescription:
+  //     "Kiddy Wallet is a digital wallet app for school students. Parents add money and set limits, and students pay by QR code at the canteen or vendor counter.",
+  //   eyebrow: "Digital school wallet",
+  //   title: "A school wallet parents control and students can use.",
+  //   text: "Kiddy Wallet is a digital wallet app for school students. Parents add money and set spending limits, and students scan a QR code to pay at the school canteen or vendor counter.",
+  //   art: { tiles: "circles", labels: ["Parent top-up", "QR payment", "School essentials"], caption: "School wallet concept · Illustrative" },
+  //   intro: {
+  //     title: "School spending, planned by parents and simple for students",
+  //     text: "Students often need to pay for food, stationery and uniforms during the school day. Kiddy Wallet lets parents add money to their child’s wallet and decide how much can be spent, while students pay with a quick QR code scan.",
+  //   },
+  //   features: {
+  //     title: "What Kiddy Wallet offers",
+  //     cols: 2,
+  //     items: [
+  //       { title: "Parent-funded wallet", text: "Parents add money to their child’s wallet whenever it is needed." },
+  //       { title: "Spending limits and allocation", text: "Parents set spending limits or allocate funds, so students spend within the amount provided." },
+  //       { title: "QR code payments", text: "Students scan a QR code at the school canteen or vendor counter to pay from their wallet balance." },
+  //       { title: "Everyday school essentials", text: "Use the wallet for food, stationery, school uniforms and other school essentials." },
+  //     ],
+  //   },
+  //   workflow: {
+  //     title: "How a purchase works",
+  //     cols: 3,
+  //     items: [
+  //       { title: "Parent adds money", text: "A parent adds money to the wallet and sets a spending limit or allocates funds." },
+  //       { title: "Student scans the QR code", text: "At the canteen or vendor counter, the student scans the QR code to pay." },
+  //       { title: "Paid from the balance", text: "The purchase is made from the wallet balance, within the amount allocated by the parent." },
+  //     ],
+  //   },
+  //   who: {
+  //     title: "Who it’s for",
+  //     text: "Parents who want to fund and guide their child’s school spending, and students who want a simple, cash-free way to pay for food, stationery, uniforms and other school essentials.",
+  //   },
+  //   questions: {
+  //     title: demoQuestionsTitle,
+  //     items: [
+  //       { title: "How do parents manage the wallet?", text: "Ask to see how a parent adds money, sets spending limits and allocates funds." },
+  //       { title: "How do payments work at the counter?", text: "Ask to see a student scanning a QR code at a canteen or vendor counter." },
+  //       { title: "What can students buy?", text: "Ask which items and vendors can be supported at your school, such as food, stationery and uniforms." },
+  //     ],
+  //   },
+  //   cta: {
+  //     title: "See Kiddy Wallet in a school day",
+  //     text: "Ask for a walkthrough from a parent adding money to a student paying at the canteen.",
+  //     label: "Request a demo",
+  //   },
+  // },
 ];
 
 // slug se product nikalne ke liye

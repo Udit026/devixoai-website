@@ -26,7 +26,7 @@ export default function ProductCard({ product, desc = "short" }) {
             aria-label={`${product.externalLabel || `Visit ${product.name}`} (opens in a new tab)`}
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-navy/80 transition-colors hover:text-brand"
           >
-            {product.externalLabel || "Visit website"} <HiArrowUpRight aria-hidden="true" />
+            {product.externalLabel || `Visit ${product.name}`} <HiArrowUpRight aria-hidden="true" />
           </a>
         )}
       </div>

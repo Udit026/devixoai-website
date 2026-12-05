@@ -5,7 +5,8 @@ import { z } from "zod";
 
 export const SERVICES = ["AI & automation", "Software development", "Product demo", "Technology consulting", "Other"];
 export const BUDGETS = ["Exploring", "Range agreed", "Prefer to discuss"];
-export const PRODUCTS = ["clicknshare", "net2school", "kiddy-wallet"];
+// export const PRODUCTS = ["clicknshare", "net2school", "kiddy-wallet"]; // purana (Kiddy Wallet ke saath)
+export const PRODUCTS = ["clicknshare", "net2school"]; // "kiddy-wallet" commented out
 
 // Optional field: khaali string ("") ko null maan lo
 const optional = (max) =>

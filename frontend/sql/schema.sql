@@ -30,7 +30,8 @@ CREATE TABLE IF NOT EXISTS inquiries (
   CONSTRAINT inquiries_service_chk CHECK (service IN
     ('AI & automation','Software development','Product demo','Technology consulting','Other')),
   CONSTRAINT inquiries_product_chk CHECK (product IS NULL OR product IN
-    ('clicknshare','net2school','kiddy-wallet')),
+    -- ('clicknshare','net2school','kiddy-wallet')),   -- purana (Kiddy Wallet ke saath)
+    ('clicknshare','net2school')),                    -- 'kiddy-wallet' commented out
   CONSTRAINT inquiries_budget_chk CHECK (budget IS NULL OR budget IN
     ('Exploring','Range agreed','Prefer to discuss')),
   CONSTRAINT inquiries_status_chk CHECK (status IN ('new','contacted','closed'))

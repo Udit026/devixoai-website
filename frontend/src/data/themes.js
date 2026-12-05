@@ -8,7 +8,7 @@ export const themes = {
   violet:       { accent: "#A78BFA", tint: "#130F1F", soft: "#201A33" },
   clicknshare:  { accent: "#A78BFA", tint: "#130F1F", soft: "#221A38" },
   net2school:   { accent: "#60A5FA", tint: "#0B1220", soft: "#13203A" },
-  kiddywallet:  { accent: "#34D399", tint: "#0A1713", soft: "#10281F" },
+  // kiddywallet:  { accent: "#34D399", tint: "#0A1713", soft: "#10281F" }, // Kiddy Wallet commented out
 };
 
 export function themeVars(name = "brand") {
