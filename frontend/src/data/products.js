@@ -15,6 +15,8 @@ export const products = [
     letter: "C",
     theme: "clicknshare",
     path: "/products/clicknshare",
+    // ---- Live website (product page + card par "Visit" button). Hatana ho to ye line delete karo ----
+    externalUrl: "https://clicknshare.ai",
     // ---- Card text (Home page) ----
     shortDesc: "AI face search for wedding and corporate event photos.",
     // ---- Card text (Products page) ----
@@ -77,6 +79,8 @@ export const products = [
     letter: "N",
     theme: "net2school",
     path: "/products/net2school",
+    // ---- Live website (product page + card par "Visit" button). Hatana ho to ye line delete karo ----
+    externalUrl: "https://net2school.in",
     shortDesc: "Live streaming, video archive and AI photo search for school events.",
     listDesc:
       "For school events. Live streaming, a video archive and AI photo search, so every event and every moment stays connected.",
@@ -134,6 +138,9 @@ export const products = [
     letter: "K",
     theme: "kiddywallet",
     path: "/products/kiddy-wallet",
+    // Kiddy Wallet ka abhi koi public link nahi hai. App publish hone par yahan Play Store / App Store ka link daalo:
+    //   externalUrl: "https://play.google.com/store/apps/details?id=...",
+    //   externalLabel: "Get the app",   (optional — button ka text; na do to "Visit Kiddy Wallet" dikhega)
     shortDesc: "A digital school wallet. Parents add money, students pay by QR code.",
     listDesc:
       "For parents and school students. Parents add money and set spending limits, and students scan a QR code at the school canteen or vendor counter to pay.",

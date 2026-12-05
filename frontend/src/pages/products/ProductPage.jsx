@@ -21,6 +21,8 @@ export default function ProductPage({ product: p }) {
         text={p.text}
         actions={[
           { label: "Request a demo", to: demo },
+          // Live website / app link (products.js mein externalUrl ho tabhi dikhta hai) — naye tab mein khulta hai
+          ...(p.externalUrl ? [{ label: `${p.externalLabel || `Visit ${p.name}`} ↗`, href: p.externalUrl, variant: "outline" }] : []),
           { label: "View all products", to: "/products", variant: "outline" },
         ]}
         art={{ variant: "panels", tiles: p.art.tiles, labels: p.art.labels, caption: p.art.caption }}
