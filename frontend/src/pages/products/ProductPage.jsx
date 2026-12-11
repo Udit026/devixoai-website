@@ -7,7 +7,7 @@ import CTAStrip from "../../components/CTAStrip";
 import { demoLink } from "../../data/products";
 
 // ============ PRODUCT PAGE TEMPLATE ============
-// Teeno product pages (ClicknShare, Net2school, Kiddy Wallet) isi ek layout se bante hain.
+// Saare product pages (ClicknShare, Net2school, School Management) isi ek layout se bante hain.
 // Content `src/data/products.js` mein hai — yahan sirf layout hai.
 // Layout badalna ho to yahan badlo, teeno pages mein change ho jayega.
 

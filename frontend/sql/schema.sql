@@ -31,7 +31,7 @@ CREATE TABLE IF NOT EXISTS inquiries (
     ('AI & automation','Software development','Product demo','Technology consulting','Other')),
   CONSTRAINT inquiries_product_chk CHECK (product IS NULL OR product IN
     -- ('clicknshare','net2school','kiddy-wallet')),   -- purana (Kiddy Wallet ke saath)
-    ('clicknshare','net2school')),                    -- 'kiddy-wallet' commented out
+    ('clicknshare','net2school','school-management')), -- 'kiddy-wallet' commented out
   CONSTRAINT inquiries_budget_chk CHECK (budget IS NULL OR budget IN
     ('Exploring','Range agreed','Prefer to discuss')),
   CONSTRAINT inquiries_status_chk CHECK (status IN ('new','contacted','closed'))
@@ -40,3 +40,9 @@ CREATE TABLE IF NOT EXISTS inquiries (
 CREATE INDEX IF NOT EXISTS inquiries_created_at_idx ON inquiries (created_at DESC);
 CREATE INDEX IF NOT EXISTS inquiries_status_idx     ON inquiries (status);
 CREATE INDEX IF NOT EXISTS inquiries_email_idx      ON inquiries (lower(email));
+
+-- Purane (pehle se bane) database ke liye: product constraint ko update karo taaki
+-- 'school-management' bhi save ho sake. Baar baar chalane par bhi safe hai.
+ALTER TABLE inquiries DROP CONSTRAINT IF EXISTS inquiries_product_chk;
+ALTER TABLE inquiries ADD CONSTRAINT inquiries_product_chk CHECK (product IS NULL OR product IN
+  ('clicknshare','net2school','school-management'));

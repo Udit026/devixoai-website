@@ -7,25 +7,25 @@ import CTAStrip from "../components/CTAStrip";
 import { products } from "../data/products";
 
 // ============ PRODUCTS PAGE ============
-// Product cards src/data/products.js se aate hain. (Ab 2 products — Kiddy Wallet commented out)
+// Product cards src/data/products.js se aate hain. (Ab 3 products — School Management naya, Kiddy Wallet commented out)
 
 export default function Products() {
   return (
     <Page
       title="Software Products for Schools, Events & Families — Devixo India"
       // description (Kiddy Wallet wala purana): "Explore ClicknShare for AI face search on event photos, Net2School for school event streaming and photo search and Kiddy Wallet for school student payments."
-      description="Explore ClicknShare for AI face search on event photos and Net2School for school event streaming and photo search."
+      description="Explore ClicknShare for AI face search on event photos, Net2School for school event streaming and photo search, and our School Management app to run the whole school in one place."
     >
       <PageHero
         eyebrow="Devixo India products"
-        title="Two products for everyday needs."
+        title="Three products for everyday needs."
         // text (purana): "Explore software for event photo search, school event streaming and school student payments."
-        text="Explore software for event photo search and school event streaming."
+        text="Explore software for event photo search, school event streaming and complete school management."
         actions={[
           { label: "Explore the products", to: "#products" },
           { label: "Ask about a product", to: "/contact?interest=demo", variant: "outline" },
         ]}
-        art={{ variant: "panels", tiles: "bars", labels: ["ClicknShare", "Net2School"/* , "Kiddy Wallet" */], caption: "Products · Illustrative" }}
+        art={{ variant: "panels", tiles: "bars", labels: ["ClicknShare", "Net2School", "School Management"/* , "Kiddy Wallet" */], caption: "Products · Illustrative" }}
       />
 
       <Section id="products" title="Find the product that fits">

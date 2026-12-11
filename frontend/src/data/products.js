@@ -1,5 +1,5 @@
 // ============ PRODUCTS DATA ============
-// Dono products (ClicknShare, Net2School) ka poora content yahin hai. Home, Products, Industries aur
+// Teeno products (ClicknShare, Net2School, School Management) ka poora content yahin hai. Home, Products, Industries aur
 // dono product pages (pages/products/*.jsx) yahin se data lete hain.
 // Text badalna ho to sirf yahan badlo — har jagah automatically update ho jayega.
 //
@@ -128,6 +128,75 @@ export const products = [
     cta: {
       title: "Walk through a school event",
       text: "Bring an event example and ask to see live streaming, the video archive and photo search end to end.",
+      label: "Request a demo",
+    },
+  },
+
+  // ===== SCHOOL MANAGEMENT (NAYA PRODUCT) =====
+  // Note: neeche ke modules general school ERP ke hisaab se likhe hain. Apne app mein jo module
+  // nahi hai use `features.items` se hata do, aur jo extra hai use jod do.
+  {
+    slug: "school-management",
+    name: "School Management",
+    letter: "S",
+    theme: "schoolmanagement",
+    path: "/products/school-management",
+    // ---- Live website / app link. Link milte hi neeche ki line se // hata ke apna URL daalo ----
+    //   externalUrl: "https://your-school-app-link.com",
+    //   externalLabel: "Open the app",   (optional — button ka text)
+    shortDesc: "One app to run the whole school: admissions, attendance, fees, exams and parent communication.",
+    listDesc:
+      "A complete school management app. Admissions, student records, attendance, fees, exams, timetables and parent communication in one place for admins, teachers, parents and students.",
+    seoTitle: "School Management Software — Run Your Whole School in One App",
+    metaDescription:
+      "Devixo India's school management app brings admissions, attendance, fees, exams, report cards, timetables and parent communication into one system for schools.",
+    eyebrow: "School management",
+    title: "Run the whole school from one app.",
+    text: "Our school management app brings admissions, attendance, fees, exams and parent communication together, so admins, teachers, parents and students all work from the same system.",
+    art: { tiles: "bars", labels: ["Attendance", "Fees", "Report cards"], caption: "School management concept · Illustrative" },
+    intro: {
+      title: "From admission to report card, in one system",
+      text: "Schools often manage students, fees, attendance and exams across registers, spreadsheets and separate tools. Our school management app keeps everything in one place, so the office, teachers and parents see the same up-to-date information.",
+    },
+    features: {
+      title: "Everything a school needs, module by module",
+      cols: 3,
+      items: [
+        { title: "Admissions & student records", text: "Register new admissions and keep every student’s profile, documents and history in one place." },
+        { title: "Attendance", text: "Teachers mark daily attendance and parents can be informed when a student is absent." },
+        { title: "Fees & payments", text: "Set fee structures, collect fees, issue receipts and track dues class by class." },
+        { title: "Exams & report cards", text: "Enter marks, calculate results and generate report cards for every class." },
+        { title: "Timetable & classes", text: "Manage classes, sections, subjects and teacher timetables." },
+        { title: "Homework & notices", text: "Share homework, circulars and announcements with students and parents." },
+        { title: "Parent, teacher & student apps", text: "Each role gets its own login to see what matters to them, from attendance to fees and results." },
+        { title: "Staff management", text: "Keep staff records and organise teachers, roles and responsibilities." },
+        { title: "Reports & dashboard", text: "See attendance, fee collection and academic reports at a glance for better decisions." },
+      ],
+    },
+    workflow: {
+      title: "How a school runs on it",
+      cols: 3,
+      items: [
+        { title: "Set up the school", text: "Add classes, sections, subjects, staff and students once." },
+        { title: "Run daily work", text: "Teachers mark attendance and share homework, and the office collects fees and manages records." },
+        { title: "Keep everyone informed", text: "Parents and students see attendance, fees, notices and results in their own app." },
+      ],
+    },
+    who: {
+      title: "Who it’s for",
+      text: "Schools of any size that want to move from registers and spreadsheets to one connected system, and the principals, office staff, teachers, parents and students who use it every day.",
+    },
+    questions: {
+      title: demoQuestionsTitle,
+      items: [
+        { title: "Which modules can we start with?", text: "Ask which modules can be switched on first, such as attendance and fees, and how the rest can be added later." },
+        { title: "How do we move our existing data?", text: "Ask how current student, staff and fee records can be imported into the app." },
+        { title: "Who can see what?", text: "Ask to see the access rules for admins, teachers, parents and students, and how data is kept secure." },
+      ],
+    },
+    cta: {
+      title: "See a school day in the app",
+      text: "Ask for a walkthrough from admission and attendance to fee collection and report cards.",
       label: "Request a demo",
     },
   },
