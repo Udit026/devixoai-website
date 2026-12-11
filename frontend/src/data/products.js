@@ -133,7 +133,7 @@ export const products = [
   },
 
   // ===== SCHOOL MANAGEMENT (NAYA PRODUCT) =====
-  // Note: neeche ke modules general school ERP ke hisaab se likhe hain. Apne app mein jo module
+  // Note: neeche ke modules general school ERP ke hisaab se likhe hain. Apne software mein jo module
   // nahi hai use `features.items` se hata do, aur jo extra hai use jod do.
   {
     slug: "school-management",
@@ -141,22 +141,22 @@ export const products = [
     letter: "S",
     theme: "schoolmanagement",
     path: "/products/school-management",
-    // ---- Live website / app link. Link milte hi neeche ki line se // hata ke apna URL daalo ----
-    //   externalUrl: "https://your-school-app-link.com",
-    //   externalLabel: "Open the app",   (optional — button ka text)
-    shortDesc: "One app to run the whole school: admissions, attendance, fees, exams and parent communication.",
+    // ---- Live website link. Link milte hi neeche ki line se // hata ke apna URL daalo ----
+    //   externalUrl: "https://your-school-website-link.com",
+    //   externalLabel: "Open the platform",   (optional — button ka text)
+    shortDesc: "Web-based software to run the whole school: admissions, attendance, fees, exams and parent communication.",
     listDesc:
-      "A complete school management app. Admissions, student records, attendance, fees, exams, timetables and parent communication in one place for admins, teachers, parents and students.",
-    seoTitle: "School Management Software — Run Your Whole School in One App",
+      "Complete web-based school management software. Admissions, student records, attendance, fees, exams, timetables and parent communication in one place for admins, teachers, parents and students.",
+    seoTitle: "School Management Software — Run Your Whole School Online",
     metaDescription:
-      "Devixo India's school management app brings admissions, attendance, fees, exams, report cards, timetables and parent communication into one system for schools.",
+      "Devixo India’s web-based school management software brings admissions, attendance, fees, exams, report cards, timetables and parent communication into one system for schools.",
     eyebrow: "School management",
-    title: "Run the whole school from one app.",
-    text: "Our school management app brings admissions, attendance, fees, exams and parent communication together, so admins, teachers, parents and students all work from the same system.",
+    title: "Run the whole school from one platform.",
+    text: "Our web-based school management software brings admissions, attendance, fees, exams and parent communication together, so admins, teachers, parents and students all work from the same system.",
     art: { tiles: "bars", labels: ["Attendance", "Fees", "Report cards"], caption: "School management concept · Illustrative" },
     intro: {
       title: "From admission to report card, in one system",
-      text: "Schools often manage students, fees, attendance and exams across registers, spreadsheets and separate tools. Our school management app keeps everything in one place, so the office, teachers and parents see the same up-to-date information.",
+      text: "Schools often manage students, fees, attendance and exams across registers, spreadsheets and separate tools. Our web-based school management software keeps everything in one place, accessible from any browser, so the office, teachers and parents see the same up-to-date information.",
     },
     features: {
       title: "Everything a school needs, module by module",
@@ -168,7 +168,7 @@ export const products = [
         { title: "Exams & report cards", text: "Enter marks, calculate results and generate report cards for every class." },
         { title: "Timetable & classes", text: "Manage classes, sections, subjects and teacher timetables." },
         { title: "Homework & notices", text: "Share homework, circulars and announcements with students and parents." },
-        { title: "Parent, teacher & student apps", text: "Each role gets its own login to see what matters to them, from attendance to fees and results." },
+        { title: "Parent, teacher & student logins", text: "Each role gets its own login to see what matters to them, from attendance to fees and results." },
         { title: "Staff management", text: "Keep staff records and organise teachers, roles and responsibilities." },
         { title: "Reports & dashboard", text: "See attendance, fee collection and academic reports at a glance for better decisions." },
       ],
@@ -179,7 +179,7 @@ export const products = [
       items: [
         { title: "Set up the school", text: "Add classes, sections, subjects, staff and students once." },
         { title: "Run daily work", text: "Teachers mark attendance and share homework, and the office collects fees and manages records." },
-        { title: "Keep everyone informed", text: "Parents and students see attendance, fees, notices and results in their own app." },
+        { title: "Keep everyone informed", text: "Parents and students see attendance, fees, notices and results through their own login." },
       ],
     },
     who: {
@@ -190,12 +190,12 @@ export const products = [
       title: demoQuestionsTitle,
       items: [
         { title: "Which modules can we start with?", text: "Ask which modules can be switched on first, such as attendance and fees, and how the rest can be added later." },
-        { title: "How do we move our existing data?", text: "Ask how current student, staff and fee records can be imported into the app." },
+        { title: "How do we move our existing data?", text: "Ask how current student, staff and fee records can be imported into the software." },
         { title: "Who can see what?", text: "Ask to see the access rules for admins, teachers, parents and students, and how data is kept secure." },
       ],
     },
     cta: {
-      title: "See a school day in the app",
+      title: "See a school day on the platform",
       text: "Ask for a walkthrough from admission and attendance to fee collection and report cards.",
       label: "Request a demo",
     },

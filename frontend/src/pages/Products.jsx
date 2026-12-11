@@ -14,7 +14,7 @@ export default function Products() {
     <Page
       title="Software Products for Schools, Events & Families — Devixo India"
       // description (Kiddy Wallet wala purana): "Explore ClicknShare for AI face search on event photos, Net2School for school event streaming and photo search and Kiddy Wallet for school student payments."
-      description="Explore ClicknShare for AI face search on event photos, Net2School for school event streaming and photo search, and our School Management app to run the whole school in one place."
+      description="Explore ClicknShare for AI face search on event photos, Net2School for school event streaming and photo search, and our web-based School Management software to run the whole school in one place."
     >
       <PageHero
         eyebrow="Devixo India products"

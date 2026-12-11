@@ -7,7 +7,7 @@ import CTAStrip from "../components/CTAStrip";
 // Do audience sections (Kiddy Wallet wala section commented out) + "different problem" section. Sab text-only sections hain.
 
 const blocks = [
-  { title: "School management", text: "Our School Management app runs the whole school in one place: admissions, attendance, fees, exams, report cards and parent communication." },
+  { title: "School management", text: "Our web-based School Management software runs the whole school in one place: admissions, attendance, fees, exams, report cards and parent communication." },
   { title: "School events", text: "For school events, Net2School combines live streaming, a video archive and AI photo search." },
   { title: "Wedding and corporate event photography", text: "ClicknShare is AI face search for event photography. Upload once, and guests find their own photos in seconds." },
   // { title: "School payments for students and parents", text: "Kiddy Wallet is a digital wallet for school students. Parents add money and set limits, and students pay by QR code at the canteen or vendor counter." }, // Kiddy Wallet commented out
@@ -26,7 +26,7 @@ export default function Industries() {
         eyebrow="Industries & audiences"
         title="Software for schools, events and families."
         // text (purana): "...finding event photos with AI face search and letting students pay at school with a parent-funded wallet."
-        text="Explore the needs behind our products, from running a whole school in one app to streaming a school event and finding event photos with AI face search."
+        text="Explore the needs behind our products, from running a whole school online to streaming a school event and finding event photos with AI face search."
         actions={[
           { label: "Explore our products", to: "/products" },
           { label: "Discuss a different use case", to: "/contact", variant: "outline" },
